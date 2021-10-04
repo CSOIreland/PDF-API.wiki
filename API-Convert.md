@@ -1,4 +1,4 @@
-[Home](Home) / [API](API) / [Convet `JSON-RPC`](API-Convert)
+[Home](Home) / [API](API) / [Convert `JSON-RPC`](API-Convert)
 
 This page contains the JSON-RPC versions of the Convert method. For the RESTful method, please go to the [RESTful page](API-Convert-RESTful) for Convert.
 
