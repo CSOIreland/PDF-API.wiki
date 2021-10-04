@@ -28,6 +28,6 @@ The Json format follow the JSON-Stat schema. Please refer to JSON-stat documenta
 {
     "jsonrpc": "2.0",
     "result": "data:application/pdf;base64,JVBERi0xLjQKJdPr6eEKMSAwIG9iago8PC9DcmVhdG9yIChDaHJvbWl1bSkKL1Byb..."    
-"id": "123"
+    "id": "123"
 }
 ```
