@@ -27,7 +27,7 @@ The Json format follow the JSON-Stat schema. Please refer to JSON-stat documenta
 ```json
 {
     "jsonrpc": "2.0",
-    "result": "data:application/pdf;base64,JVBERi0xLjQKJdPr6eEKMSAwIG9iago8PC9DcmVhdG9yIChDaHJvbWl1bSkKL1Byb2R1Y2VyIChTa2lhL1BERi..."    
+    "result": "data:application/pdf;base64,JVBERi0xLjQKJdPr6eEKMSAwIG9iago8PC9DcmVhdG9yIChDaHJvbWl1bSkKL1Byb..."    
 "id": "123"
 }
 ```
