@@ -1,8 +1,14 @@
-Welcome to the **PDF-API Wiki** in GitHub.  
+Welcome to the **PDF-API Wiki** in GitHub. 
+The PDF API can be used to convert:
+
+1. A CSO domain based URL to a PDF file
+
+2. Merge multiple CSO domain based URLs to a PDF file. This API can also filter out specified comma separated HTML elements using their Ids from the URLs. 
+Master headers and footers may be also specified.  
 Here you can find the following information about the system:
 
 * #### [API](API)
-  Details of all Private APIs for developers and Public APIs for end-users by using `JSON-PRC`, `RESTful` and `PxAPIv1.0` endpoints.
+  Details of all Private APIs for developers and Public APIs for end-users by using `JSON-PRC` and `RESTful` endpoints.
 * #### [Developer](Developer)
   Technical information for developers who wish to deep dive into the code
 
