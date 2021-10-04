@@ -9,5 +9,5 @@ Here you can find the following information about the **API**.
 <hr>
 
 * #### Data
-  * [Convert](https://github.com/PDF-API/wiki/API-Convert)  
-  * [Merge](https://github.com/PDF-API/wiki/API-Merge)  
+  * [Convert](https://github.com/CSOIreland/PDF-API/wiki/API-Convert)  
+  * [Merge](https://github.com/CSOIreland/PDF-API/wiki/API-Merge)  
