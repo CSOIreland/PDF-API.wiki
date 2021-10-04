@@ -5,7 +5,7 @@ This page contains the RESTful versions of the Create method. For the JSON-RPC m
 
 ## Create a PDF file from a CSO domain URL.
 
-Returns a Collection of JsonStat items. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/.
+Returns a PDF file.
 
 **Authentication:** `Anonymous` 
 
