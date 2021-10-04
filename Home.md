@@ -1,4 +1,4 @@
-Welcome to the *PDF-API Wiki** in GitHub.  
+Welcome to the **PDF-API Wiki** in GitHub.  
 Here you can find the following information about the system:
 
 * #### [API](API)
