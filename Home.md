@@ -8,7 +8,7 @@ Master headers and footers may be also specified.
 Here you can find the following information about the system:
 
 * #### [API](API)
-  Details of all Private APIs for developers and Public APIs for end-users by using `JSON-PRC` and `RESTful` endpoints.
+  Details of all Public APIs for end-users by using `JSON-PRC` and `RESTful` endpoints.
 * #### [Developer](Developer)
   Technical information for developers who wish to deep dive into the code
 
