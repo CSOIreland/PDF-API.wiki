@@ -4,7 +4,7 @@ Here you can find the following information about the **API**.
 
 **N.B.** Unless explicitly specified, the APIs are `JSON-RPC` based.
 
-* [Home (this page)](https://github.com/PDF-API/wiki/API)
+* [Home (this page)](https://github.com/CSOIreland/PDF-API/wiki)
 
 <hr>
 
