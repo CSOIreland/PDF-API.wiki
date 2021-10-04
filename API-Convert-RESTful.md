@@ -11,7 +11,7 @@ Returns a PDF file.
 
 **Privilege :** `N/A` 
 
-**Method:** `PxStat.Data.Cube_API.Create`
+**Method:** `PxStat.Data.Cube_API.Create/{urls}`
 
 **Parameters:**
 * urls - The URL to convert to PDF.
