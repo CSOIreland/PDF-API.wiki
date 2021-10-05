@@ -13,7 +13,7 @@ Returns a PDF file.
 **Method:** `PxStat.Data.Cube_API.Create/{urls}`
 
 **Parameters:**
-* urls - The URL to convert to PDF.
+* urls - The URLs to convert to PDF.
 
 **Return:** `PDF file`
 
