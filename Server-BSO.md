@@ -14,7 +14,7 @@ Note the following:
 
 
 `
-namespace PxStat.System.Settings
+namespace PDFapi.System.Settings
 {
     internal class Language_BSO_Read : BaseTemplate_Read<Language_DTO_Read, Language_VLD_Read>
     {
