@@ -9,7 +9,6 @@
   * [Base Templates](Server-Base-Templates)
   * [DTO](Server-DTO)
   * [BSO](Server-BSO)
-  * [ADO](Server-ADO)
   * [API](Server-API)
   * [Validation](Server-Validation)
   * [Sanitization and Cleansing](Server-Sanitization-and-Cleansing)
