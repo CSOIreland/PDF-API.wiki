@@ -20,7 +20,7 @@ Returns a base64 PDF string
 |`chromeCommandLineOptions` | Array[String]  | null or empty | Chrome Command Line Options |
 |`printOptions` | JSON Object  | null or empty | Print options |
 
-the default value for the chromeCommandLineOptions are:
+The default value for the chromeCommandLineOptions are:
 
 ```json
 {
@@ -31,6 +31,32 @@ the default value for the chromeCommandLineOptions are:
     ]
 }
 ```
+The full list of chromeCommandLineOptions are available here: https://peter.sh/experiments/chromium-command-line-switches
+
+The default value for the printOptions are:
+
+```json
+{
+   "printOptions":{
+      "landscape":false,
+      "displayHeaderFooter":false,
+      "printBackground":false,
+      "scale":1,
+      "paperWidth":8.5,
+      "paperHeight":11,
+      "marginTop":1,
+      "marginBottom":1,
+      "marginLeft":1,
+      "marginRight":1,
+      "pageRanges":"",
+      "ignoreInvalidPageRanges":false,
+      "headerTemplate":"",
+      "footerTemplate":"",
+      "preferCSSPageSize":false
+   }
+}
+```
+The full list of printOptions are available here: https://chromedevtools.github.io/devtools-protocol/tot/Page/#method-printToPDF
 
 **Return:** `json`
 
