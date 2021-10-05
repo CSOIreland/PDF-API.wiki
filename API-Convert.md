@@ -10,7 +10,7 @@ Returns a base64 PDF string
 
 **Privilege :** `N/A` 
 
-**Method:** `PxStat.Data.Cube_API.Create`
+**Method:** `PDFapi.Data.Convert_API.Create`
 
 **Parameters:**
 
