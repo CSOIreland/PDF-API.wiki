@@ -10,7 +10,7 @@ Returns a PDF file.
 
 **Privilege :** `N/A` 
 
-**Method:** `PxStat.Data.Cube_API.Create/{urls}`
+**Method:** `PDFapi.Data.Convert_API.Create/{urls}`
 
 **Parameters:**
 * urls - The URLs to convert to PDF.
