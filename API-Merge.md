@@ -18,7 +18,7 @@ Returns a base64 PDF string
 | :--- | :--- | :--- | :--- | 
 |`urls`  | Array[string]  | null or empty | URLs to convert to PDF  |
 |`chromeCommandLineOptions` | Array[string]  | *see below | Chrome Command Line Options |
-|`printOptions` | JSON Object  | **see below | Print options |
+|`printOptions` | JSON Object  | **see below | Print Options |
 |`htmlIdsToCut` | Array[string]  | null or empty | HTML Ids to filter out of URLs |
 |`htmlIdForMasterHeader` | string  | null or empty | HTML Id to use as the master header on the first page of the PDF |
 |`htmlIdForMasterFooter` | string  | null or empty | HTML Id to use as the master footer on the last page of the PDF |
