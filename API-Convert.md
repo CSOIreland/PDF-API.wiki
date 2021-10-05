@@ -18,7 +18,7 @@ Returns a base64 PDF string
 | :--- | :--- | :--- | :--- | 
 |`urls`  | string  | null or empty | URL to convert to PDF  |
 |`chromeCommandLineOptions` | Array[string]  | *see below | Chrome Command Line Options |
-|`printOptions` | JSON Object  | **see below | Print options |
+|`printOptions` | JSON Object  | **see below | Print Options |
 |`returnType` | string  | byteArray | Return type of API |
 
 *The default value for the chromeCommandLineOptions are:
