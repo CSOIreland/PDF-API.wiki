@@ -17,4 +17,6 @@ Returns a PDF file.
 
 **Return:** `PDF file`
 
+An example is shown below:
+
 ![PDF File](images/pdfConvert.png)
