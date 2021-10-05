@@ -61,7 +61,7 @@ The full list of printOptions are available here: https://chromedevtools.github.
 
 **Return:** `json`
 
-The Json format follow the JSON-Stat schema. Please refer to JSON-stat documentation. An example is shown below:
+An example is shown below:
 
 ```json
 {
