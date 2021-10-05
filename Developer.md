@@ -15,4 +15,3 @@
   * [Sanitization and Cleansing](Server-Sanitization-and-Cleansing)
   * [Cache](Server-Cache)
   * [Error Handling and Logging](Server-Error-handling-and-Logging) 
-  * [Security](Server-Security)
