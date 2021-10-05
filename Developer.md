@@ -6,7 +6,6 @@
 * #### Server Tier
   * [Folder Structure](Server-Folder-Structure)
   * [Custom Attributes](Server-Custom-Attributes)
-  * [Multilingual Support](Server-Multilingual-Support)
   * [Base Templates](Server-Base-Templates)
   * [DTO](Server-DTO)
   * [BSO](Server-BSO)
