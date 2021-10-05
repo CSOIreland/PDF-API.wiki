@@ -2,7 +2,7 @@
 
 This page contains the RESTful version of the Create method. For the JSON-RPC method, please go to the [Merge `JSON-RPC`](API-Merge) for Merge.
 
-## Create a PDF file from a CSO domain URL.
+## Create a PDF file from merging multiple CSO domain URLs.
 
 Returns a PDF file.
 
