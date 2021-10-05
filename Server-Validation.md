@@ -3,7 +3,7 @@
 Description of **Server Side Validation**, using **Fluent Validation **as a validation framework with code example for creating the Validator.
 
 ## Summary.
-PxStat uses FluentValidation as a validation framework. For details, please see https://fluentvalidation.net/. 
+PDF-API uses FluentValidation as a validation framework. For details, please see https://fluentvalidation.net/. 
 The FluentValidation Validators are part of the BaseTemplate model - a relevant validator must be injected into the Base class during construction.
 
 ## Creating the Validator.
