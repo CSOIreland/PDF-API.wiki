@@ -17,3 +17,4 @@ Returns a PDF file.
 * urls - The URL to convert to PDF.
 
 **Return:** `PDF file`
+![PDF File](/images/pdfConvert.png)
