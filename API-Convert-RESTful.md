@@ -1,7 +1,7 @@
 [Home](Home) / [API](API) / [Convert `RESTful`](API-Convert-RESTful)
 
 
-This page contains the RESTful versions of the Create method. For the JSON-RPC method, please go to the [Convert `JSON-RPC`](API-Convert).
+This page contains the RESTful versions of the Create method. For the JSON-RPC method, please go to the [Convert `JSON-RPC`](API-Convert) for Convert.
 
 ## Create a PDF file from a CSO domain URL.
 
