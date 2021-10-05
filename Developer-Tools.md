@@ -9,7 +9,7 @@ TortoiseGit is a Windows Shell Interface to Git and based on TortoiseSVN. It's o
 * [Tortoise Git](https://tortoisegit.org/)
 * [Tortoise Git Download](https://tortoisegit.org/download/)
 
-The PxStat repository is available in GitHub at https://github.com/CSOIreland/PxStat.git.
+The PDF-API repository is available in GitHub at https://github.com/CSOIreland/PDF-API.git.
 
 For Cloning a repository see the GitHub guide [How to clone a repository](https://help.github.com/en/articles/cloning-a-repository).
 
