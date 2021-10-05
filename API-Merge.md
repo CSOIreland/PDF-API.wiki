@@ -1,4 +1,4 @@
-[Home](Home) / [API](API) / [Convert `JSON-RPC`](API-Convert)
+[Home](Home) / [API](API) / [Merge `JSON-RPC`](API-Convert)
 
 This page contains the JSON-RPC versions of the Create method for merging to a PDF from multiple URLs. For the RESTful method, please go to the [RESTful page](API-Merge-RESTful) for Convert.
 
