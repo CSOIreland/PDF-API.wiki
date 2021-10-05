@@ -20,6 +20,18 @@ Returns a base64 PDF string
 |`chromeCommandLineOptions` | Array[String]  | null or empty | Chrome Command Line Options |
 |`printOptions` | JSON Object  | null or empty | Print options |
 
+the default value for the chromeCommandLineOptions are:
+
+````json
+{
+    "chromeCommandLineOptions":[
+       "headless",
+       "disable-gpu",
+       "run-all-compositor-stages-before-draw"
+    ]
+}
+```
+
 **Return:** `json`
 
 The Json format follow the JSON-Stat schema. Please refer to JSON-stat documentation. An example is shown below:
