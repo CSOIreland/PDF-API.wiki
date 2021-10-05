@@ -18,4 +18,4 @@ Returns a PDF file.
 
 **Return:** `PDF file`
 
-![PDF File](/images/pdfConvert.png)
+![PDF File](images/pdfConvert.png)
