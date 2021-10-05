@@ -29,9 +29,9 @@ An API is called from an external client, using the namespace, API and method na
 <p>
 {
     "jsonrpc": "2.0",
-    "method" : "PxStat.System.Navigation.Navigation_API.Read",
+    "method" : "PDFapi.Data.Convert_API.Create",
     "params" : {
-    	"RlsCode":188
+    	...
     	},
-    "id": "2"
+    "id": "123"
 }
