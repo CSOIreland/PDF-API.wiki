@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Merge `JSON-RPC`](API-Merge)
 
-This page contains the JSON-RPC versions of the Create method for merging to a PDF from multiple URLs. For the RESTful method, please go to the [Merge `RESTful`](API-Merge) for Merge.
+This page contains the JSON-RPC versions of the Create method for merging to a PDF from multiple URLs. For the RESTful method, please go to the [Merge `RESTful`](API-Merge-RESTful) for Merge.
 
 ## Create a PDF file from merging multiple CSO domain URLs.
 
