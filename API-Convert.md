@@ -22,7 +22,7 @@ Returns a base64 PDF string
 
 the default value for the chromeCommandLineOptions are:
 
-````json
+```json
 {
     "chromeCommandLineOptions":[
        "headless",
