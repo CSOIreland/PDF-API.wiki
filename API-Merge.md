@@ -1,1 +1,75 @@
-* TODO
+[Home](Home) / [API](API) / [Convert `JSON-RPC`](API-Convert)
+
+This page contains the JSON-RPC versions of the Create method for merging to a PDF from multiple URLs. For the RESTful method, please go to the [RESTful page](API-Merge-RESTful) for Convert.
+
+## Create a PDF file from merging multiple CSO domain URLs.
+
+Returns a base64 PDF string 
+
+**Authentication:** `Anonymous` 
+
+**Privilege :** `N/A` 
+
+**Method:** `PxStat.Data.Cube_API.Create`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`urls`  | Array[string]  | null or empty | URLs to convert to PDF  |
+|`chromeCommandLineOptions` | Array[string]  | *see below | Chrome Command Line Options |
+|`printOptions` | JSON Object  | **see below | Print options |
+|`htmlIdsToCut` | Array[string]  | null or empty | Print options |
+|`htmlIdForMasterHeader` | string  | null or empty | Print options |
+|`htmlIdForMasterFooter` | string  | **see below | Print options |
+|`returnType` | string  | byteArray | Return type of API |
+
+*The default value for the chromeCommandLineOptions are:
+
+```json
+{
+    "chromeCommandLineOptions":[
+       "headless",
+       "disable-gpu",
+       "run-all-compositor-stages-before-draw"
+    ]
+}
+```
+The full list of chromeCommandLineOptions are available here: https://peter.sh/experiments/chromium-command-line-switches
+
+**The default value for the printOptions are:
+
+```json
+{
+   "printOptions":{
+      "landscape":false,
+      "displayHeaderFooter":false,
+      "printBackground":false,
+      "scale":1,
+      "paperWidth":8.5,
+      "paperHeight":11,
+      "marginTop":1,
+      "marginBottom":1,
+      "marginLeft":1,
+      "marginRight":1,
+      "pageRanges":"",
+      "ignoreInvalidPageRanges":false,
+      "headerTemplate":"",
+      "footerTemplate":"",
+      "preferCSSPageSize":false
+   }
+}
+```
+The full list of printOptions are available here: https://chromedevtools.github.io/devtools-protocol/tot/Page/#method-printToPDF
+
+**Return:** `json`
+
+The Json format follow the JSON-Stat schema. Please refer to JSON-stat documentation. An example is shown below:
+
+```json
+{
+    "jsonrpc": "2.0",
+    "result": "data:application/pdf;base64,JVBERi0xLjQKJdPr6eEKMSAwIG9iago8PC9DcmVhdG9yIChDaHJvbWl1bSkKL1Byb..."    
+    "id": "123"
+}
+```
