@@ -19,9 +19,9 @@ Returns a base64 PDF string
 |`urls`  | Array[string]  | null or empty | URLs to convert to PDF  |
 |`chromeCommandLineOptions` | Array[string]  | *see below | Chrome Command Line Options |
 |`printOptions` | JSON Object  | **see below | Print options |
-|`htmlIdsToCut` | Array[string]  | null or empty | Print options |
-|`htmlIdForMasterHeader` | string  | null or empty | Print options |
-|`htmlIdForMasterFooter` | string  | **see below | Print options |
+|`htmlIdsToCut` | Array[string]  | null or empty | HTML Ids to filter out of URLs |
+|`htmlIdForMasterHeader` | string  | null or empty | HTML Id to use as the master header on the first page of the PDF |
+|`htmlIdForMasterFooter` | string  | null or empty | HTML Id to use as the master footer on the last page of the PDF |
 |`returnType` | string  | byteArray | Return type of API |
 
 *The default value for the chromeCommandLineOptions are:
@@ -71,7 +71,11 @@ The Json format follow the JSON-Stat schema. Please refer to JSON-stat documenta
    "jsonrpc":"2.0",
    "method":"PDFapi.Data.Convert_API.Create",
    "params":{
-      "urls": [ "https://data.cso.ie" ],
+      "urls": [ "https://data.cso.ie",
+      "https://www.cso.ie/en/indexpdf.html" ],
+      "htmlIdsToCut": ["header", "footer"],
+      "htmlIdForMasterHeader": "header",
+      "htmlIdForMasterFooter": "footer",
       "chromeCommandLineOptions":[
          "headless",
          "disable-gpu",
@@ -79,13 +83,14 @@ The Json format follow the JSON-Stat schema. Please refer to JSON-stat documenta
       ],
       "printOptions":{
          "paperWidth":8.3,
+         "PaperWidth": 4.4,
          "paperHeight":11.7,
          "scale":1.0,
-         "pageRanges":"1"
+         "pageRanges":"1",
+         "printBackground":true
       },
-    "returnType":"base64String"
-   },
-   "id": 123
+      "returnType":"base64String"
+   }
 }
 ```
 
