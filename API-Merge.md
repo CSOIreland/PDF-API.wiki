@@ -62,6 +62,33 @@ The full list of chromeCommandLineOptions are available here: https://peter.sh/e
 ```
 The full list of printOptions are available here: https://chromedevtools.github.io/devtools-protocol/tot/Page/#method-printToPDF
 
+**POST Body:** `json`
+
+The Json format follow the JSON-Stat schema. Please refer to JSON-stat documentation. An example is shown below:
+
+```json
+{
+   "jsonrpc":"2.0",
+   "method":"PDFapi.Data.Convert_API.Create",
+   "params":{
+      "urls": [ "https://data.cso.ie" ],
+      "chromeCommandLineOptions":[
+         "headless",
+         "disable-gpu",
+         "run-all-compositor-stages-before-draw"
+      ],
+      "printOptions":{
+         "paperWidth":8.3,
+         "paperHeight":11.7,
+         "scale":1.0,
+         "pageRanges":"1"
+      },
+    "returnType":"base64String"
+   },
+   "id": 123
+}
+```
+
 **Return:** `json`
 
 The Json format follow the JSON-Stat schema. Please refer to JSON-stat documentation. An example is shown below:
