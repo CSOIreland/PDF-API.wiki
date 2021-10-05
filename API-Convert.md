@@ -16,11 +16,12 @@ Returns a base64 PDF string
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`urls`  | String  | null or empty | URL to convert to PDF  |
-|`chromeCommandLineOptions` | Array[String]  | null or empty | Chrome Command Line Options |
-|`printOptions` | JSON Object  | null or empty | Print options |
+|`urls`  | string  | null or empty | URL to convert to PDF  |
+|`chromeCommandLineOptions` | Array[string]  | *see below | Chrome Command Line Options |
+|`printOptions` | JSON Object  | **see below | Print options |
+|`returnType` | string  | byteArray | Return type of API |
 
-The default value for the chromeCommandLineOptions are:
+*The default value for the chromeCommandLineOptions are:
 
 ```json
 {
@@ -33,7 +34,7 @@ The default value for the chromeCommandLineOptions are:
 ```
 The full list of chromeCommandLineOptions are available here: https://peter.sh/experiments/chromium-command-line-switches
 
-The default value for the printOptions are:
+**The default value for the printOptions are:
 
 ```json
 {
