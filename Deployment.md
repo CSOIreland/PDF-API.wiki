@@ -7,7 +7,7 @@ You need to add the PublishChromeDriver tag i.e.
 in .csproj file as shown below:
 
 `<PropertyGroup>`
-  `<PublishChromeDriver>true</PublishChromeDriver>`
+   `<PublishChromeDriver>true</PublishChromeDriver>`
 `</PropertyGroup>`
 
 This will publish the chrome driver when publishing the project.
