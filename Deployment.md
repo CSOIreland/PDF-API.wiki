@@ -1,6 +1,6 @@
 1. To publish the Chrome driver to an environment, i.e. test, production etc.
 
-   You need to add the PublishChromeDriver tag i.e.
+   You will need to add the PublishChromeDriver tag i.e.
 
    ``<PublishChromeDriver>true</PublishChromeDriver> ``
 
@@ -12,7 +12,8 @@
 
    This will publish the chrome driver when publishing the project.
 
-2. You will also need to install Google Chrome in the deployment server, if it is not already installed. 
+2. You will also need to install Google Chrome version 95.0.4638.69in the deployment server.
+   If a different version is installed you will need to uninstall it using the Control Panel. 
    
    You will need to install version 95.0.4638.69 
    To install download from here: https://chromium.cypress.io/win64/stable/95.0.4638.69
