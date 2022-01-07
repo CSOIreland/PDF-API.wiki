@@ -12,7 +12,7 @@
 
    This will publish the chrome driver when publishing the project.
 
-2. You will also need to install Google Chrome version 95.0.4638.69in the deployment server.
+2. You will also need to install Google Chrome version 95.0.4638.0 in the deployment server.
    If a different version is installed you will need to uninstall it using the Control Panel. 
    
    You will need to install version 95.0.4638.69 
