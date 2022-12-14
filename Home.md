@@ -8,11 +8,11 @@ Master headers and footers may be also specified.
 
 Here you can find the following information about the system:
 
-* #### [API](API)
+* [API](API)
   Details of all Public APIs for end-users by using `JSON-PRC` and `RESTful` endpoints.
-* #### [Developer](Developer)
+* [Developer](Developer)
   Technical information for developers who wish to deep dive into the code
-* #### [Deployment](Deployment)
+* [Deployment](Deployment)
   Details of deployment.
 
 Please raise a [New Issue](https://github.com/CSOIreland/PDF-API/issues/new/choose) if you have any query about the documentation or the system.
