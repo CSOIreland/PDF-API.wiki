@@ -2,11 +2,11 @@
 
    You will need to add the PublishChromeDriver tag i.e.
 
-   ``<PublishChromeDriver>true</PublishChromeDriver> ``
+   `<PublishChromeDriver>true</PublishChromeDriver>`
 
    in .csproj file as shown below:
 
-   `<PropertyGroup>`
+`   <PropertyGroup>`
       `<PublishChromeDriver>true</PublishChromeDriver>`
    `</PropertyGroup>`
 
