@@ -6,7 +6,7 @@
 
    in .csproj file as shown below:
 
-`   <PropertyGroup>`
+   `<PropertyGroup>`
       `<PublishChromeDriver>true</PublishChromeDriver>`
    `</PropertyGroup>`
 
