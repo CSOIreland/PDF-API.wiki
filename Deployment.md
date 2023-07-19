@@ -20,7 +20,8 @@
    browser. This will download the zip file for the browser version.
 
    On the server to be installed create the directory C:\Program Files\Google\Chrome\Application, if it doesn't exist already.
-   If it exists already and there are files and directories in the directory remove them.
+   If it exists already and there are files and directories in the directory make a backup copy and then remove them. If anything goes wrong with the 
+   installation you can always revert back to the previous version by using the backup.
    Open the zip file and copy the contents of the chrome-win directory to C:\Program Files\Google\Chrome\Application.
 
    To test double click on chrome in the C:\Program Files\Google\Chrome\Application directory. This should open Google Chrome.
