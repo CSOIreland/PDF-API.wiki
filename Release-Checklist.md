@@ -16,12 +16,6 @@
   - [ ] Enable the maintenance mode by setting the key `API_JSONRPC_MAINTENANCE` to `TRUE` in the **Web.config**. This is highly recommended for the `Live` environment to freeze the application and avoid any issue during the upgrade of all Tiers (Server, Database, Client).
   - [ ] Publish the `server` compiled code using **Visual Studio** from the SVN Tag in the relevant environment
 
-  #### Database
-  - [ ] Log into the database server and copy the `db` folder from SVN Tag anywhere in the Server.
-  - [ ] Run the **PowerShell** script `update.ps1` as Administrator
-  - [ ] Follow the instruction against the relevant environment
-
-
 ### Step 3. Verification
 - [ ] Disable the maintenance mode by setting the key `API_JSONRPC_MAINTENANCE` to `FALSE` in the **Web.config** of the published `Live` environment to unfreeze the application.
 - [ ] Check each environment is up and running
